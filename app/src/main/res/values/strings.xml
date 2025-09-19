@@ -8,7 +8,6 @@
     <string name="message_sent">Message sent</string>
     <string name="connection_error">Connection error. Please try again.</string>
     <string name="empty_message">Please enter a message</string>
-    <string name="gemini_api_key">AIzaSyCVj-Jbj5tX2W-v7GcKaf9HSifZ_az2mfg</string>
     <string name="clear_chat">Clear Chat</string>
     <string name="profile_image_desc">User Profile Image</string>
     <string name="alert_message">Are you sure you want to clear all chat messages?</string>
