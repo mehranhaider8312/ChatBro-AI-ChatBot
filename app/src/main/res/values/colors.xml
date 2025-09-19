@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="primary_color">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="accent_color">#FF4081</color>
+
+    <!-- Background Colors -->
+    <color name="background_color">#FAFAFA</color>
+    <color name="surface_color">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_color">#212121</color>
+    <color name="secondary_text_color">#757575</color>
+    <color name="bot_text_color">#212121</color>
+    <color name="user_text_color">#FFFFFF</color>
+    <color name="hint_color">#9E9E9E</color>
+    <color name="timestamp_color">#9E9E9E</color>
+
+    <!-- Message Background Colors -->
+    <color name="bot_message_bg">#F5F5F5</color>
+    <color name="user_message_bg">#2196F3</color>
+    <color name="message_border">#E0E0E0</color>
+
+    <!-- Common Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="dark_gray">#616161</color>
+
+    <color name="bot_label_color">#666666</color>
+    <color name="user_label_color">#FFD600</color>
+
+    <!-- New Card Background Colors -->
+    <color name="recipe_card_start">#FFF3E0</color>
+    <color name="recipe_card_end">#FFCC80</color>
+    <color name="recipe_card_border">#FFB74D</color>
+
+    <color name="chat_card_start">#E3F2FD</color>
+    <color name="chat_card_end">#90CAF9</color>
+    <color name="chat_card_border">#64B5F6</color>
+
+    <color name="image_card_start">#FCE4EC</color>
+    <color name="image_card_end">#F48FB1</color>
+    <color name="image_card_border">#EC407A</color>
+
+    <color name="default_layout_start">#F8F9FF</color>
+    <color name="default_layout_end">#E8F4F8</color>
+    <color name="default_layout_border">#E1F5FE</color>
+
+</resources>

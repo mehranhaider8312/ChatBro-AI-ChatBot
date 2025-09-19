@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ChatBro</string>
+    <string name="welcome_msg">Welcome to ChatBro</string>
+    <string name="send_button_desc">Message send to start chat</string>
+    <string name="type_message_hint">Start Chat</string>
+    <string name="send_message">Send message</string>
+    <string name="bot_typing">Bot is typing...</string>
+    <string name="message_sent">Message sent</string>
+    <string name="connection_error">Connection error. Please try again.</string>
+    <string name="empty_message">Please enter a message</string>
+    <string name="gemini_api_key">AIzaSyCVj-Jbj5tX2W-v7GcKaf9HSifZ_az2mfg</string>
+    <string name="clear_chat">Clear Chat</string>
+    <string name="profile_image_desc">User Profile Image</string>
+    <string name="alert_message">Are you sure you want to clear all chat messages?</string>
+    <string name="cancel">Cancel</string>
+    <string name="bot">Bot</string>
+    <string name="user">You</string>
+    <string name="button_to_delete_chats">Button to delete chats</string>
+    <string name="bot_message">What can I do for you Today ?</string>
+    <string name="recipe_of_the_day">Recipe of the day</string>
+    <string name="recipe_name">Avacado Salad</string>
+    <string name="start_a_chat">Start a Chat ?</string>
+    <string name="genrate_an_image">Genrate an Image</string>
+    <string name="genrate_image_icon">genrate image icon</string>
+    <string name="genrate_text_icon">genrate text icon</string>
+    <string name="recipe_images">recipe images</string>
+</resources>
